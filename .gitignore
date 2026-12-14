@@ -1,0 +1,22 @@
+# secrets and local state never belong in the repo
+config.json
+credentials.json
+keypairs/
+*.pem
+*.key
+.env
+agent.pub
+
+# runtime
+logs/
+state/
+sessions/
+work/
+tmp_out/
+temp/
+__pycache__/
+*.pyc
+
+# local snapshots of other people's kits
+kit191/
+vendor_kit/

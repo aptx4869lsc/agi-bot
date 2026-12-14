@@ -1,0 +1,3 @@
+# The bot runs on the Python standard library alone.
+# Optional helpers (all guarded by try/except in code):
+Pillow>=10.0        # PNG -> JPEG conversion for screenshot gates
